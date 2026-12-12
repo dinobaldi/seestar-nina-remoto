@@ -1,0 +1,10 @@
+{
+ "nome": "ZWO Seestar S50",
+ "ottica": "50 mm f/5, 250 mm (APO triplet)",
+ "sensore": "Sony IMX462, 1920×1080, 2.9 µm",
+ "scala": 2.39,
+ "campo": "0.72° × 1.28°",
+ "montatura": "alt-az",
+ "software": "N.I.N.A. 3.2 + Livestack, ASTAP",
+ "bias_adu": 470
+}

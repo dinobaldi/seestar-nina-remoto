@@ -1,0 +1,674 @@
+{
+"IC1805": {
+"it": {
+"nome": "IC 1805 – Nebulosa Cuore",
+"cost": "Cassiopea",
+"testo": "Una regione di formazione stellare a circa 7.500 anni luce, larga quasi 200 anni luce. Il suo «motore» è l'ammasso aperto Melotte 15, al centro: stelle giovanissime e caldissime, alcune 50 volte più massicce del Sole. Il loro vento stellare scava la cavità e modella il gas a forma di cuore. Il rosso è idrogeno ionizzato (Hα), che brilla eccitato dalla luce ultravioletta. Accanto c'è la sorella IC 1848, l'Anima: insieme sono la coppia «Cuore e Anima».",
+"periodo": "da ottobre a febbraio; alta sopra l'orizzonte nord per gran parte della notte, circumpolare dall'Italia"
+},
+"en": {
+"nome": "IC 1805 – Heart Nebula",
+"cost": "Cassiopeia",
+"testo": "A star-forming region about 7,500 light-years away and almost 200 light-years across. Its “engine” is the open cluster Melotte 15 at the centre: very young, very hot stars, some 50 times more massive than the Sun. Their stellar wind carves the cavity and shapes the gas into a heart. The red is ionised hydrogen (Hα), glowing under ultraviolet light. Next to it lies its sister IC 1848, the Soul: together they form the “Heart and Soul” pair.",
+"periodo": "October to February; high in the northern sky for most of the night, circumpolar from Italy"
+},
+"es": {
+"nome": "IC 1805 – Nebulosa del Corazón",
+"cost": "Casiopea",
+"testo": "Una región de formación estelar a unos 7.500 años luz, de casi 200 años luz de ancho. Su «motor» es el cúmulo abierto Melotte 15, en el centro: estrellas jovencísimas y muy calientes, algunas 50 veces más masivas que el Sol. Su viento estelar excava la cavidad y da al gas forma de corazón. El rojo es hidrógeno ionizado (Hα), que brilla excitado por la luz ultravioleta. Al lado está su hermana IC 1848, el Alma: juntas forman la pareja «Corazón y Alma».",
+"periodo": "de octubre a febrero; alta en el cielo norte gran parte de la noche, circumpolar desde Italia"
+},
+"fr": {
+"nome": "IC 1805 – Nébuleuse du Cœur",
+"cost": "Cassiopée",
+"testo": "Une région de formation d'étoiles à environ 7 500 années-lumière, large de près de 200 années-lumière. Son « moteur » est l'amas ouvert Melotte 15, au centre : des étoiles très jeunes et très chaudes, certaines 50 fois plus massives que le Soleil. Leur vent stellaire creuse la cavité et donne au gaz sa forme de cœur. Le rouge est de l'hydrogène ionisé (Hα), qui brille sous l'effet du rayonnement ultraviolet. À côté se trouve sa sœur IC 1848, l'Âme : ensemble elles forment le couple « Cœur et Âme ».",
+"periodo": "d'octobre à février ; haute dans le ciel nord une grande partie de la nuit, circumpolaire depuis l'Italie"
+},
+"de": {
+"nome": "IC 1805 – Herznebel",
+"cost": "Kassiopeia",
+"testo": "Ein Sternentstehungsgebiet in etwa 7.500 Lichtjahren Entfernung, fast 200 Lichtjahre groß. Sein „Motor“ ist der offene Sternhaufen Melotte 15 im Zentrum: sehr junge, sehr heiße Sterne, manche 50-mal massereicher als die Sonne. Ihr Sternwind höhlt den Hohlraum aus und formt das Gas zu einem Herzen. Das Rot ist ionisierter Wasserstoff (Hα), der unter ultraviolettem Licht leuchtet. Daneben liegt die Schwester IC 1848, die Seele: Zusammen bilden sie das Paar „Herz und Seele“.",
+"periodo": "Oktober bis Februar; hoch am Nordhimmel fast die ganze Nacht, von Italien aus zirkumpolar"
+}
+},
+"IC1848": {
+"it": {
+"nome": "IC 1848 – Nebulosa Anima",
+"cost": "Cassiopea",
+"testo": "La gemella della Nebulosa Cuore, a circa 6.500 anni luce. Dentro c'è un ammasso aperto di stelle giovani, con pochi milioni di anni: la loro radiazione scolpisce «pilastri» e globuli di gas freddo. In quei globuli le stelle si stanno ancora formando. È così estesa che il Seestar ne inquadra solo una parte. Il nome di catalogo IC 1848 indica in realtà l'ammasso al centro; la nebulosa è anche Sh2-199.",
+"periodo": "da ottobre a febbraio, come la vicina Nebulosa Cuore; circumpolare dall'Italia"
+},
+"en": {
+"nome": "IC 1848 – Soul Nebula",
+"cost": "Cassiopeia",
+"testo": "The twin of the Heart Nebula, about 6,500 light-years away. Inside is an open cluster of young stars only a few million years old: their radiation sculpts “pillars” and globules of cold gas. Stars are still forming in those globules. It is so large that the Seestar frames only part of it. The catalogue name IC 1848 actually refers to the central cluster; the nebula is also Sh2-199.",
+"periodo": "October to February, like the nearby Heart Nebula; circumpolar from Italy"
+},
+"es": {
+"nome": "IC 1848 – Nebulosa del Alma",
+"cost": "Casiopea",
+"testo": "La gemela de la Nebulosa del Corazón, a unos 6.500 años luz. Dentro hay un cúmulo abierto de estrellas jóvenes, de pocos millones de años: su radiación esculpe «pilares» y glóbulos de gas frío. En esos glóbulos todavía se están formando estrellas. Es tan extensa que el Seestar solo encuadra una parte. El nombre de catálogo IC 1848 indica en realidad el cúmulo central; la nebulosa también es Sh2-199.",
+"periodo": "de octubre a febrero, como la vecina Nebulosa del Corazón; circumpolar desde Italia"
+},
+"fr": {
+"nome": "IC 1848 – Nébuleuse de l'Âme",
+"cost": "Cassiopée",
+"testo": "La jumelle de la Nébuleuse du Cœur, à environ 6 500 années-lumière. Elle abrite un amas ouvert d'étoiles jeunes de quelques millions d'années : leur rayonnement sculpte des « piliers » et des globules de gaz froid. Dans ces globules, des étoiles sont encore en formation. Elle est si étendue que le Seestar n'en cadre qu'une partie. Le nom de catalogue IC 1848 désigne en réalité l'amas central ; la nébuleuse est aussi Sh2-199.",
+"periodo": "d'octobre à février, comme la Nébuleuse du Cœur voisine ; circumpolaire depuis l'Italie"
+},
+"de": {
+"nome": "IC 1848 – Seelennebel",
+"cost": "Kassiopeia",
+"testo": "Der Zwilling des Herznebels, in etwa 6.500 Lichtjahren Entfernung. Darin liegt ein offener Haufen junger Sterne, nur wenige Millionen Jahre alt: Ihre Strahlung formt „Säulen“ und Globulen aus kaltem Gas. In diesen Globulen entstehen noch Sterne. Er ist so ausgedehnt, dass der Seestar nur einen Teil davon erfasst. Die Katalogbezeichnung IC 1848 meint eigentlich den zentralen Haufen; der Nebel heißt auch Sh2-199.",
+"periodo": "Oktober bis Februar, wie der benachbarte Herznebel; von Italien aus zirkumpolar"
+}
+},
+"IC443": {
+"it": {
+"nome": "IC 443 – Nebulosa Medusa",
+"cost": "Gemelli",
+"testo": "È ciò che resta di una supernova esplosa tra 3.000 e 30.000 anni fa, a circa 5.000 anni luce, vicino alla stella Propus (η Geminorum). L'onda d'urto si scontra con una nube molecolare: è uno dei migliori laboratori per studiare come le supernove accelerano i raggi cosmici. Al suo interno c'è una stella di neutroni che corre via dal luogo dell'esplosione. I filamenti a «ombrello» fanno pensare alla campana di una medusa.",
+"periodo": "da dicembre a marzo; nei Gemelli, accanto alla stella Propus"
+},
+"en": {
+"nome": "IC 443 – Jellyfish Nebula",
+"cost": "Gemini",
+"testo": "What remains of a supernova that exploded between 3,000 and 30,000 years ago, about 5,000 light-years away, near the star Propus (η Geminorum). The shock wave is colliding with a molecular cloud: it is one of the best laboratories for studying how supernovae accelerate cosmic rays. Inside it a neutron star is racing away from the site of the explosion. The “umbrella” filaments recall the bell of a jellyfish.",
+"periodo": "December to March; in Gemini, next to the star Propus"
+},
+"es": {
+"nome": "IC 443 – Nebulosa de la Medusa",
+"cost": "Géminis",
+"testo": "Es lo que queda de una supernova que explotó hace entre 3.000 y 30.000 años, a unos 5.000 años luz, cerca de la estrella Propus (η Geminorum). La onda de choque choca con una nube molecular: es uno de los mejores laboratorios para estudiar cómo las supernovas aceleran los rayos cósmicos. En su interior una estrella de neutrones huye a toda velocidad del lugar de la explosión. Los filamentos en «paraguas» recuerdan la campana de una medusa.",
+"periodo": "de diciembre a marzo; en Géminis, junto a la estrella Propus"
+},
+"fr": {
+"nome": "IC 443 – Nébuleuse de la Méduse",
+"cost": "Gémeaux",
+"testo": "C'est ce qui reste d'une supernova qui a explosé il y a entre 3 000 et 30 000 ans, à environ 5 000 années-lumière, près de l'étoile Propus (η Geminorum). L'onde de choc percute un nuage moléculaire : c'est l'un des meilleurs laboratoires pour étudier comment les supernovae accélèrent les rayons cosmiques. À l'intérieur, une étoile à neutrons s'éloigne à toute vitesse du lieu de l'explosion. Les filaments en « ombrelle » évoquent la cloche d'une méduse.",
+"periodo": "de décembre à mars ; dans les Gémeaux, à côté de l'étoile Propus"
+},
+"de": {
+"nome": "IC 443 – Quallennebel",
+"cost": "Zwillinge",
+"testo": "Es ist der Rest einer Supernova, die vor 3.000 bis 30.000 Jahren explodierte, etwa 5.000 Lichtjahre entfernt, nahe dem Stern Propus (η Geminorum). Die Stoßwelle trifft auf eine Molekülwolke: eines der besten Labore, um zu untersuchen, wie Supernovae kosmische Strahlung beschleunigen. Im Inneren rast ein Neutronenstern vom Ort der Explosion davon. Die „schirmartigen“ Filamente erinnern an den Schirm einer Qualle.",
+"periodo": "Dezember bis März; in den Zwillingen, neben dem Stern Propus"
+}
+},
+"IC444": {
+"it": {
+"nome": "IC 444 – nebulosa a riflessione nei Gemelli",
+"cost": "Gemelli",
+"testo": "Una nebulosa a riflessione poco fotografata, a nord della Medusa, illuminata dalla stella 12 Geminorum. Diversamente dalle nebulose rosse a emissione, qui la polvere non brilla di luce propria: diffonde la luce delle stelle vicine, e per questo tende al bluastro. Si trova nella stessa grande regione di gas e polvere di IC 443. Nelle foto amatoriali appare come un velo tenue attraversato da nubi scure: un buon test per chi elabora.",
+"periodo": "da dicembre a marzo, insieme alla Medusa"
+},
+"en": {
+"nome": "IC 444 – reflection nebula in Gemini",
+"cost": "Gemini",
+"testo": "A rarely photographed reflection nebula north of the Jellyfish, lit by the star 12 Geminorum. Unlike red emission nebulae, here the dust does not shine with its own light: it scatters the light of nearby stars, which is why it looks bluish. It sits in the same large region of gas and dust as IC 443. In amateur photos it appears as a faint veil crossed by dark clouds: a good test for anyone processing it.",
+"periodo": "December to March, together with the Jellyfish"
+},
+"es": {
+"nome": "IC 444 – nebulosa de reflexión en Géminis",
+"cost": "Géminis",
+"testo": "Una nebulosa de reflexión poco fotografiada, al norte de la Medusa, iluminada por la estrella 12 Geminorum. A diferencia de las nebulosas rojas de emisión, aquí el polvo no brilla con luz propia: difunde la luz de las estrellas cercanas, por eso tiende al azulado. Está en la misma gran región de gas y polvo que IC 443. En las fotos de aficionados aparece como un velo tenue atravesado por nubes oscuras: una buena prueba para quien la procesa.",
+"periodo": "de diciembre a marzo, junto con la Medusa"
+},
+"fr": {
+"nome": "IC 444 – nébuleuse par réflexion dans les Gémeaux",
+"cost": "Gémeaux",
+"testo": "Une nébuleuse par réflexion peu photographiée, au nord de la Méduse, éclairée par l'étoile 12 Geminorum. Contrairement aux nébuleuses rouges en émission, ici la poussière ne brille pas par elle-même : elle diffuse la lumière des étoiles proches, d'où sa teinte bleutée. Elle se trouve dans la même grande région de gaz et de poussière qu'IC 443. Sur les photos d'amateurs elle apparaît comme un voile ténu traversé de nuages sombres : un bon test pour qui la traite.",
+"periodo": "de décembre à mars, avec la Méduse"
+},
+"de": {
+"nome": "IC 444 – Reflexionsnebel in den Zwillingen",
+"cost": "Zwillinge",
+"testo": "Ein selten fotografierter Reflexionsnebel nördlich der Qualle, beleuchtet vom Stern 12 Geminorum. Anders als rote Emissionsnebel leuchtet der Staub hier nicht selbst: Er streut das Licht naher Sterne und wirkt deshalb bläulich. Er liegt im selben großen Gas- und Staubgebiet wie IC 443. Auf Amateurfotos erscheint er als zarter Schleier, durchzogen von dunklen Wolken: ein guter Test für jede Bearbeitung.",
+"periodo": "Dezember bis März, zusammen mit der Qualle"
+}
+},
+"LDN1516": {
+"it": {
+"nome": "LDN 1516 – nebulosa oscura",
+"cost": "Cefeo/Cassiopea",
+"testo": "La «L» sta per Lynds Dark Nebula: il catalogo di nebulose oscure compilato da Beverly Lynds nel 1962 a partire dalle lastre fotografiche della Palomar Sky Survey. Una nebulosa oscura è una nube di polvere così densa da nascondere le stelle dietro di sé: la si «vede» per assenza. Sono i bozzoli dove nasceranno future stelle. Per la fotografia è un soggetto difficile: tutto il segnale sta nelle sfumature deboli del fondo.",
+"periodo": "da settembre a gennaio; tra Cefeo e Cassiopea, circumpolare"
+},
+"en": {
+"nome": "LDN 1516 – dark nebula",
+"cost": "Cepheus/Cassiopeia",
+"testo": "The “L” stands for Lynds Dark Nebula: the catalogue of dark nebulae compiled by Beverly Lynds in 1962 from the photographic plates of the Palomar Sky Survey. A dark nebula is a cloud of dust so dense that it hides the stars behind it: you “see” it by absence. They are the cocoons where future stars will be born. For photography it is a hard subject: all the signal lies in the faint shades of the background.",
+"periodo": "September to January; between Cepheus and Cassiopeia, circumpolar"
+},
+"es": {
+"nome": "LDN 1516 – nebulosa oscura",
+"cost": "Cefeo/Casiopea",
+"testo": "La «L» significa Lynds Dark Nebula: el catálogo de nebulosas oscuras compilado por Beverly Lynds en 1962 a partir de las placas fotográficas del Palomar Sky Survey. Una nebulosa oscura es una nube de polvo tan densa que oculta las estrellas que tiene detrás: se «ve» por ausencia. Son los capullos donde nacerán futuras estrellas. En fotografía es un objetivo difícil: toda la señal está en los matices débiles del fondo.",
+"periodo": "de septiembre a enero; entre Cefeo y Casiopea, circumpolar"
+},
+"fr": {
+"nome": "LDN 1516 – nébuleuse obscure",
+"cost": "Céphée/Cassiopée",
+"testo": "Le « L » signifie Lynds Dark Nebula : le catalogue de nébuleuses obscures établi par Beverly Lynds en 1962 à partir des plaques photographiques du Palomar Sky Survey. Une nébuleuse obscure est un nuage de poussière si dense qu'il cache les étoiles situées derrière : on la « voit » par absence. Ce sont les cocons où naîtront de futures étoiles. En photo c'est un sujet difficile : tout le signal est dans les nuances faibles du fond.",
+"periodo": "de septembre à janvier ; entre Céphée et Cassiopée, circumpolaire"
+},
+"de": {
+"nome": "LDN 1516 – Dunkelnebel",
+"cost": "Kepheus/Kassiopeia",
+"testo": "Das „L“ steht für Lynds Dark Nebula: der Katalog der Dunkelnebel, den Beverly Lynds 1962 anhand der Fotoplatten des Palomar Sky Survey erstellte. Ein Dunkelnebel ist eine Staubwolke, so dicht, dass sie die Sterne dahinter verdeckt: Man „sieht“ ihn durch Abwesenheit. Es sind die Kokons, in denen künftige Sterne entstehen. Fotografisch ein schwieriges Motiv: Das ganze Signal steckt in den schwachen Abstufungen des Hintergrunds.",
+"periodo": "September bis Januar; zwischen Kepheus und Kassiopeia, zirkumpolar"
+}
+},
+"M1": {
+"it": {
+"nome": "M 1 – Nebulosa Granchio",
+"cost": "Toro",
+"testo": "Il resto della supernova del 1054, registrata dagli astronomi cinesi: per 23 giorni fu visibile anche di giorno. Si trova a circa 6.500 anni luce e si espande a circa 1.500 km/s. Al centro c'è una pulsar che ruota 30 volte al secondo: una stella di neutroni di 20 km che pesa più del Sole. Fu il primo oggetto del catalogo di Messier (1758), che lo annotò perché non lo si confondesse con una cometa. Il nome «Granchio» viene da un disegno di Lord Rosse del 1844.",
+"periodo": "da novembre a marzo; culmina a mezzanotte a inizio dicembre"
+},
+"en": {
+"nome": "M 1 – Crab Nebula",
+"cost": "Taurus",
+"testo": "The remnant of the supernova of 1054, recorded by Chinese astronomers: for 23 days it was visible even in daylight. It lies about 6,500 light-years away and expands at about 1,500 km/s. At its centre is a pulsar spinning 30 times a second: a 20 km neutron star heavier than the Sun. It was the first object in Messier's catalogue (1758), noted so that it would not be mistaken for a comet. The name “Crab” comes from a drawing by Lord Rosse in 1844.",
+"periodo": "November to March; it culminates at midnight in early December"
+},
+"es": {
+"nome": "M 1 – Nebulosa del Cangrejo",
+"cost": "Tauro",
+"testo": "El resto de la supernova de 1054, registrada por los astrónomos chinos: durante 23 días fue visible incluso de día. Está a unos 6.500 años luz y se expande a unos 1.500 km/s. En el centro gira un púlsar 30 veces por segundo: una estrella de neutrones de 20 km que pesa más que el Sol. Fue el primer objeto del catálogo de Messier (1758), que lo anotó para que no se confundiera con un cometa. El nombre «Cangrejo» viene de un dibujo de Lord Rosse de 1844.",
+"periodo": "de noviembre a marzo; culmina a medianoche a principios de diciembre"
+},
+"fr": {
+"nome": "M 1 – Nébuleuse du Crabe",
+"cost": "Taureau",
+"testo": "Le rémanent de la supernova de 1054, notée par les astronomes chinois : pendant 23 jours elle fut visible même en plein jour. Elle se trouve à environ 6 500 années-lumière et s'étend à environ 1 500 km/s. En son centre tourne un pulsar, 30 fois par seconde : une étoile à neutrons de 20 km plus lourde que le Soleil. Ce fut le premier objet du catalogue de Messier (1758), qui l'y nota pour qu'on ne la confonde pas avec une comète. Le nom « Crabe » vient d'un dessin de Lord Rosse en 1844.",
+"periodo": "de novembre à mars ; elle culmine à minuit début décembre"
+},
+"de": {
+"nome": "M 1 – Krebsnebel",
+"cost": "Stier",
+"testo": "Der Überrest der Supernova von 1054, die chinesische Astronomen verzeichneten: 23 Tage lang war sie sogar bei Tag sichtbar. Er liegt etwa 6.500 Lichtjahre entfernt und dehnt sich mit rund 1.500 km/s aus. In seinem Zentrum rotiert ein Pulsar 30-mal pro Sekunde: ein 20 km großer Neutronenstern, schwerer als die Sonne. Er war das erste Objekt in Messiers Katalog (1758), der ihn notierte, damit man ihn nicht mit einem Kometen verwechselt. Der Name „Krebs“ stammt von einer Zeichnung Lord Rosses aus dem Jahr 1844.",
+"periodo": "November bis März; Anfang Dezember kulminiert er um Mitternacht"
+}
+},
+"M15": {
+"it": {
+"nome": "M 15 – Grande Ammasso di Pegaso",
+"cost": "Pegaso",
+"testo": "Uno degli ammassi globulari più antichi conosciuti: circa 12 miliardi di anni, quasi quanto l'universo. Contiene più di 100.000 stelle in una sfera di 175 anni luce, a 33.000 anni luce da noi. Il nucleo è «collassato», tra i più densi della Galassia, e forse ospita un buco nero di massa intermedia. Dentro c'è Pease 1, la prima nebulosa planetaria scoperta in un ammasso globulare (1928). Per l'elaborazione è una prova severa: separare le stelle del centro senza bruciarle.",
+"periodo": "da agosto a novembre; in Pegaso, nelle prime ore di sera in autunno"
+},
+"en": {
+"nome": "M 15 – Great Pegasus Cluster",
+"cost": "Pegasus",
+"testo": "One of the oldest known globular clusters: about 12 billion years, almost as old as the universe. It holds more than 100,000 stars in a sphere 175 light-years across, 33,000 light-years from us. Its core has “collapsed”, one of the densest in the Galaxy, and may host an intermediate-mass black hole. Inside is Pease 1, the first planetary nebula discovered in a globular cluster (1928). For processing it is a tough test: separating the core stars without burning them out.",
+"periodo": "August to November; in Pegasus, early in the evening in autumn"
+},
+"es": {
+"nome": "M 15 – cúmulo globular de Pegaso",
+"cost": "Pegaso",
+"testo": "Uno de los cúmulos globulares más antiguos conocidos: unos 12 mil millones de años, casi la edad del universo. Contiene más de 100.000 estrellas en una esfera de 175 años luz, a 33.000 años luz de nosotros. Su núcleo está «colapsado», uno de los más densos de la Galaxia, y quizá alberga un agujero negro de masa intermedia. Dentro está Pease 1, la primera nebulosa planetaria descubierta en un cúmulo globular (1928). Para el procesado es una prueba dura: separar las estrellas del centro sin quemarlas.",
+"periodo": "de agosto a noviembre; en Pegaso, a primera hora de la noche en otoño"
+},
+"fr": {
+"nome": "M 15 – Grand amas de Pégase",
+"cost": "Pégase",
+"testo": "L'un des amas globulaires les plus anciens connus : environ 12 milliards d'années, presque l'âge de l'univers. Il contient plus de 100 000 étoiles dans une sphère de 175 années-lumière, à 33 000 années-lumière de nous. Son noyau s'est « effondré », l'un des plus denses de la Galaxie, et abrite peut-être un trou noir de masse intermédiaire. On y trouve Pease 1, la première nébuleuse planétaire découverte dans un amas globulaire (1928). Pour le traitement c'est une épreuve sévère : séparer les étoiles du centre sans les brûler.",
+"periodo": "d'août à novembre ; dans Pégase, en début de soirée en automne"
+},
+"de": {
+"nome": "M 15 – Kugelsternhaufen im Pegasus",
+"cost": "Pegasus",
+"testo": "Einer der ältesten bekannten Kugelsternhaufen: etwa 12 Milliarden Jahre, fast so alt wie das Universum. Er enthält über 100.000 Sterne in einer Kugel von 175 Lichtjahren, 33.000 Lichtjahre von uns entfernt. Sein Kern ist „kollabiert“, einer der dichtesten der Galaxis, und beherbergt vielleicht ein Schwarzes Loch mittlerer Masse. Darin liegt Pease 1, der erste in einem Kugelsternhaufen entdeckte planetarische Nebel (1928). Für die Bearbeitung eine harte Prüfung: die Sterne im Zentrum trennen, ohne sie auszubrennen.",
+"periodo": "August bis November; im Pegasus, im Herbst am frühen Abend"
+}
+},
+"M33": {
+"it": {
+"nome": "M 33 – Galassia del Triangolo",
+"cost": "Triangolo",
+"testo": "La terza galassia del Gruppo Locale, dopo Andromeda e la Via Lattea, a circa 2,7-3 milioni di anni luce. Con un cielo molto buio è l'oggetto più lontano visibile a occhio nudo. Ha bracci a spirale ampi e «flocculenti», punteggiati di nebulose rosa: NGC 604 è una delle regioni di formazione stellare più grandi conosciute, 40 volte la Nebulosa di Orione. Contiene circa 40 miliardi di stelle e forse è un satellite di Andromeda. Dà il meglio con tante ore di posa e un'elaborazione che non bruci il nucleo.",
+"periodo": "da ottobre a gennaio; nel Triangolo, alta a sud nelle sere d'autunno"
+},
+"en": {
+"nome": "M 33 – Triangulum Galaxy",
+"cost": "Triangulum",
+"testo": "The third galaxy of the Local Group, after Andromeda and the Milky Way, about 2.7–3 million light-years away. Under a very dark sky it is the most distant object visible to the naked eye. It has broad, “flocculent” spiral arms dotted with pink nebulae: NGC 604 is one of the largest star-forming regions known, 40 times the Orion Nebula. It contains about 40 billion stars and may be a satellite of Andromeda. It shines with many hours of exposure and processing that does not burn out the core.",
+"periodo": "October to January; in Triangulum, high in the south on autumn evenings"
+},
+"es": {
+"nome": "M 33 – Galaxia del Triángulo",
+"cost": "Triángulo",
+"testo": "La tercera galaxia del Grupo Local, tras Andrómeda y la Vía Láctea, a unos 2,7–3 millones de años luz. Con un cielo muy oscuro es el objeto más lejano visible a simple vista. Tiene brazos espirales amplios y «floculentos», salpicados de nebulosas rosadas: NGC 604 es una de las mayores regiones de formación estelar conocidas, 40 veces la Nebulosa de Orión. Contiene unos 40 mil millones de estrellas y quizá es un satélite de Andrómeda. Da lo mejor con muchas horas de exposición y un procesado que no queme el núcleo.",
+"periodo": "de octubre a enero; en el Triángulo, alta al sur en las noches de otoño"
+},
+"fr": {
+"nome": "M 33 – Galaxie du Triangle",
+"cost": "Triangle",
+"testo": "La troisième galaxie du Groupe local, après Andromède et la Voie lactée, à environ 2,7–3 millions d'années-lumière. Sous un ciel très noir c'est l'objet le plus lointain visible à l'œil nu. Elle a des bras spiraux larges et « floconneux », parsemés de nébuleuses roses : NGC 604 est l'une des plus grandes régions de formation d'étoiles connues, 40 fois la Nébuleuse d'Orion. Elle contient environ 40 milliards d'étoiles et est peut-être un satellite d'Andromède. Elle donne le meilleur avec de nombreuses heures de pose et un traitement qui ne brûle pas le noyau.",
+"periodo": "d'octobre à janvier ; dans le Triangle, haute au sud les soirs d'automne"
+},
+"de": {
+"nome": "M 33 – Dreiecksgalaxie",
+"cost": "Dreieck",
+"testo": "Die drittgrößte Galaxie der Lokalen Gruppe nach Andromeda und Milchstraße, etwa 2,7–3 Millionen Lichtjahre entfernt. Unter sehr dunklem Himmel ist sie das fernste mit bloßem Auge sichtbare Objekt. Sie hat weite, „flockige“ Spiralarme voller rosa Nebel: NGC 604 ist eines der größten bekannten Sternentstehungsgebiete, 40-mal so groß wie der Orionnebel. Sie enthält etwa 40 Milliarden Sterne und ist vielleicht ein Begleiter von Andromeda. Am besten wirkt sie mit vielen Stunden Belichtung und einer Bearbeitung, die den Kern nicht ausbrennt.",
+"periodo": "Oktober bis Januar; im Dreieck, an Herbstabenden hoch im Süden"
+}
+},
+"M74": {
+"it": {
+"nome": "M 74 – Galassia Fantasma",
+"cost": "Pesci",
+"testo": "Una spirale «di manuale», vista quasi perfettamente di faccia, a circa 32 milioni di anni luce. È chiamata «Fantasma» perché ha una luminosità superficiale bassissima: tra gli oggetti di Messier è uno dei più difficili da vedere. Ha due bracci ben definiti con nebulose e ammassi blu, ed è stata uno dei primi bersagli del James Webb (2022). Ci sono esplose diverse supernove: SN 2002ap, SN 2003gd, SN 2013ej.",
+"periodo": "da ottobre a gennaio; nei Pesci, a sud nelle sere d'autunno"
+},
+"en": {
+"nome": "M 74 – Phantom Galaxy",
+"cost": "Pisces",
+"testo": "A “textbook” spiral seen almost perfectly face-on, about 32 million light-years away. It is called the “Phantom” because its surface brightness is extremely low: among Messier objects it is one of the hardest to see. It has two well-defined arms with nebulae and blue clusters, and it was one of the first targets of the James Webb telescope (2022). Several supernovae have exploded in it: SN 2002ap, SN 2003gd, SN 2013ej.",
+"periodo": "October to January; in Pisces, in the south on autumn evenings"
+},
+"es": {
+"nome": "M 74 – Galaxia Fantasma",
+"cost": "Piscis",
+"testo": "Una espiral «de manual», vista casi perfectamente de frente, a unos 32 millones de años luz. Se llama «Fantasma» porque su brillo superficial es bajísimo: entre los objetos Messier es uno de los más difíciles de ver. Tiene dos brazos bien definidos con nebulosas y cúmulos azules, y fue uno de los primeros objetivos del James Webb (2022). En ella han estallado varias supernovas: SN 2002ap, SN 2003gd, SN 2013ej.",
+"periodo": "de octubre a enero; en Piscis, al sur en las noches de otoño"
+},
+"fr": {
+"nome": "M 74 – Galaxie fantôme",
+"cost": "Poissons",
+"testo": "Une spirale « de manuel », vue presque parfaitement de face, à environ 32 millions d'années-lumière. On l'appelle « Fantôme » parce que sa brillance de surface est très faible : parmi les objets de Messier, c'est l'un des plus difficiles à voir. Elle a deux bras bien définis avec des nébuleuses et des amas bleus, et fut l'une des premières cibles du télescope James Webb (2022). Plusieurs supernovae y ont explosé : SN 2002ap, SN 2003gd, SN 2013ej.",
+"periodo": "d'octobre à janvier ; dans les Poissons, au sud les soirs d'automne"
+},
+"de": {
+"nome": "M 74 – Phantom-Galaxie",
+"cost": "Fische",
+"testo": "Eine Spirale „wie aus dem Lehrbuch“, fast perfekt von oben gesehen, etwa 32 Millionen Lichtjahre entfernt. Sie heißt „Phantom“, weil ihre Flächenhelligkeit extrem gering ist: Unter den Messier-Objekten gehört sie zu den am schwersten sichtbaren. Sie hat zwei klar ausgeprägte Arme mit Nebeln und blauen Haufen und war eines der ersten Ziele des James-Webb-Teleskops (2022). Mehrere Supernovae sind in ihr explodiert: SN 2002ap, SN 2003gd, SN 2013ej.",
+"periodo": "Oktober bis Januar; in den Fischen, an Herbstabenden im Süden"
+}
+},
+"NGC2264": {
+"it": {
+"nome": "NGC 2264 – Nebulosa Cono e Ammasso Albero di Natale",
+"cost": "Unicorno",
+"testo": "Un'unica regione con tre soggetti a circa 2.500 anni luce. L'ammasso Albero di Natale è a forma di abete, con la punta in basso. La Nebulosa Cono è un pilastro di polvere scura lungo 7 anni luce che punta verso la stella in cima all'albero. La Nebulosa Pelliccia di Volpe è fatta di gas rosso e polvere. La stella più brillante, S Monocerotis, è un sistema doppio di stelle giganti da migliaia di volte la luminosità del Sole. È una nursery stellare: stelle di pochi milioni di anni, ancora circondate dal gas da cui sono nate.",
+"periodo": "da gennaio a marzo; nell'Unicorno, vicino a Orione"
+},
+"en": {
+"nome": "NGC 2264 – Cone Nebula and Christmas Tree Cluster",
+"cost": "Monoceros",
+"testo": "A single region with three subjects, about 2,500 light-years away. The Christmas Tree cluster is shaped like a fir tree, upside down. The Cone Nebula is a 7-light-year pillar of dark dust pointing towards the star at the top of the tree. The Fox Fur Nebula is made of red gas and dust. The brightest star, S Monocerotis, is a double system of giant stars thousands of times as luminous as the Sun. It is a stellar nursery: stars a few million years old, still wrapped in the gas they were born from.",
+"periodo": "January to March; in Monoceros, near Orion"
+},
+"es": {
+"nome": "NGC 2264 – Nebulosa del Cono y Cúmulo del Árbol de Navidad",
+"cost": "Unicornio",
+"testo": "Una única región con tres objetos, a unos 2.500 años luz. El cúmulo del Árbol de Navidad tiene forma de abeto, con la punta hacia abajo. La Nebulosa del Cono es un pilar de polvo oscuro de 7 años luz que apunta hacia la estrella de la cima del árbol. La Nebulosa Piel de Zorro está hecha de gas rojo y polvo. La estrella más brillante, S Monocerotis, es un sistema doble de estrellas gigantes miles de veces más luminosas que el Sol. Es una guardería estelar: estrellas de pocos millones de años, todavía envueltas en el gas del que nacieron.",
+"periodo": "de enero a marzo; en el Unicornio, cerca de Orión"
+},
+"fr": {
+"nome": "NGC 2264 – Nébuleuse du Cône et amas de l'Arbre de Noël",
+"cost": "Licorne",
+"testo": "Une seule région avec trois sujets, à environ 2 500 années-lumière. L'amas de l'Arbre de Noël a la forme d'un sapin, pointe en bas. La Nébuleuse du Cône est un pilier de poussière sombre long de 7 années-lumière qui pointe vers l'étoile au sommet de l'arbre. La Nébuleuse de la Fourrure de Renard est faite de gaz rouge et de poussière. L'étoile la plus brillante, S Monocerotis, est un système double d'étoiles géantes des milliers de fois plus lumineuses que le Soleil. C'est une pouponnière d'étoiles : des étoiles de quelques millions d'années, encore enveloppées du gaz dont elles sont nées.",
+"periodo": "de janvier à mars ; dans la Licorne, près d'Orion"
+},
+"de": {
+"nome": "NGC 2264 – Konusnebel und Weihnachtsbaumhaufen",
+"cost": "Einhorn",
+"testo": "Eine einzige Region mit drei Motiven, etwa 2.500 Lichtjahre entfernt. Der Weihnachtsbaumhaufen hat die Form einer Tanne, mit der Spitze nach unten. Der Konusnebel ist eine 7 Lichtjahre lange Säule aus dunklem Staub, die auf den Stern an der Baumspitze zeigt. Der Fuchspelznebel besteht aus rotem Gas und Staub. Der hellste Stern, S Monocerotis, ist ein Doppelsystem aus Riesensternen, tausendfach heller als die Sonne. Es ist eine Sternenkinderstube: Sterne von wenigen Millionen Jahren, noch umhüllt vom Gas, aus dem sie entstanden sind.",
+"periodo": "Januar bis März; im Einhorn, nahe dem Orion"
+}
+},
+"NGC281": {
+"it": {
+"nome": "NGC 281 – Nebulosa Pacman",
+"cost": "Cassiopea",
+"testo": "Il suo profilo ricorda il personaggio del videogioco Namco del 1980: la «bocca» è una banda di polvere scura che taglia la nebulosa rossa. Si trova a circa 9.500 anni luce, nel braccio di Perseo della Galassia. L'ammasso al centro, IC 1590, ha un sistema multiplo di stelle massicce (HD 5005) che ne illumina il gas. Dentro ci sono globuli di Bok: nodi di gas freddo dove forse nasceranno nuove stelle. È perfetta per un intermezzo sui videogiochi astronomici vintage.",
+"periodo": "da settembre a gennaio; in Cassiopea, alta a nord quasi tutta la notte"
+},
+"en": {
+"nome": "NGC 281 – Pacman Nebula",
+"cost": "Cassiopeia",
+"testo": "Its outline recalls the character of Namco's 1980 video game: the “mouth” is a dark dust lane cutting through the red nebula. It lies about 9,500 light-years away, in the Perseus arm of the Galaxy. The central cluster, IC 1590, has a multiple system of massive stars (HD 5005) that lights up the gas. Inside are Bok globules: knots of cold gas where new stars may be born. A perfect excuse for a detour into vintage astronomy video games.",
+"periodo": "September to January; in Cassiopeia, high in the north almost all night"
+},
+"es": {
+"nome": "NGC 281 – Nebulosa Pacman",
+"cost": "Casiopea",
+"testo": "Su silueta recuerda al personaje del videojuego de Namco de 1980: la «boca» es una banda de polvo oscuro que corta la nebulosa roja. Está a unos 9.500 años luz, en el brazo de Perseo de la Galaxia. El cúmulo central, IC 1590, tiene un sistema múltiple de estrellas masivas (HD 5005) que ilumina el gas. Dentro hay glóbulos de Bok: nudos de gas frío donde quizá nacerán nuevas estrellas. Perfecta para un paréntesis sobre los videojuegos astronómicos de época.",
+"periodo": "de septiembre a enero; en Casiopea, alta en el norte casi toda la noche"
+},
+"fr": {
+"nome": "NGC 281 – Nébuleuse Pac-Man",
+"cost": "Cassiopée",
+"testo": "Sa silhouette rappelle le personnage du jeu vidéo de Namco de 1980 : la « bouche » est une bande de poussière sombre qui entaille la nébuleuse rouge. Elle se trouve à environ 9 500 années-lumière, dans le bras de Persée de la Galaxie. L'amas central, IC 1590, contient un système multiple d'étoiles massives (HD 5005) qui illumine le gaz. On y trouve des globules de Bok : des nœuds de gaz froid où naîtront peut-être de nouvelles étoiles. Parfaite pour un intermède sur les jeux vidéo astronomiques d'époque.",
+"periodo": "de septembre à janvier ; dans Cassiopée, haute au nord presque toute la nuit"
+},
+"de": {
+"nome": "NGC 281 – Pacman-Nebel",
+"cost": "Kassiopeia",
+"testo": "Sein Umriss erinnert an die Figur aus Namcos Videospiel von 1980: Der „Mund“ ist ein dunkles Staubband, das den roten Nebel durchschneidet. Er liegt etwa 9.500 Lichtjahre entfernt im Perseus-Arm der Galaxis. Der zentrale Haufen IC 1590 enthält ein Mehrfachsystem massereicher Sterne (HD 5005), das das Gas zum Leuchten bringt. Darin befinden sich Bok-Globulen: Knoten aus kaltem Gas, in denen vielleicht neue Sterne entstehen. Perfekt für einen Abstecher zu alten Astronomie-Videospielen.",
+"periodo": "September bis Januar; in der Kassiopeia, fast die ganze Nacht hoch im Norden"
+}
+},
+"NGC6888": {
+"it": {
+"nome": "NGC 6888 – Nebulosa Crescente",
+"cost": "Cigno",
+"testo": "Una bolla di gas soffiata da una sola stella: WR 136, una Wolf-Rayet che perde massa a velocità impressionante prima di esplodere come supernova. A circa 5.000 anni luce, è larga 25 anni luce. Il vento stellare veloce raggiunge il gas espulso in precedenza e lo comprime in un guscio luminoso. Il bordo rosso è idrogeno (Hα); con i filtri dual-band, come quello LP del Seestar, appare anche un guscio esterno verde-azzurro di ossigeno (OIII). WR 136 ha solo circa 4,5 milioni di anni: brucia in fretta e muore giovane.",
+"periodo": "da giugno a ottobre; nel Cigno, allo zenit nelle sere d'estate"
+},
+"en": {
+"nome": "NGC 6888 – Crescent Nebula",
+"cost": "Cygnus",
+"testo": "A bubble of gas blown by a single star: WR 136, a Wolf-Rayet star shedding mass at an astonishing rate before exploding as a supernova. About 5,000 light-years away, it is 25 light-years wide. The fast stellar wind catches up with gas expelled earlier and compresses it into a glowing shell. The red rim is hydrogen (Hα); with dual-band filters, like the Seestar's LP, a blue-green outer shell of oxygen (OIII) also appears. WR 136 is only about 4.5 million years old: it burns fast and dies young.",
+"periodo": "June to October; in Cygnus, at the zenith on summer evenings"
+},
+"es": {
+"nome": "NGC 6888 – Nebulosa Creciente",
+"cost": "Cisne",
+"testo": "Una burbuja de gas soplada por una sola estrella: WR 136, una Wolf-Rayet que pierde masa a una velocidad impresionante antes de estallar como supernova. A unos 5.000 años luz, mide 25 años luz. El viento estelar rápido alcanza el gas expulsado antes y lo comprime en una cáscara luminosa. El borde rojo es hidrógeno (Hα); con filtros dual-band, como el LP del Seestar, aparece también una cáscara exterior verdiazulada de oxígeno (OIII). WR 136 tiene solo unos 4,5 millones de años: arde deprisa y muere joven.",
+"periodo": "de junio a octubre; en el Cisne, en el cenit las noches de verano"
+},
+"fr": {
+"nome": "NGC 6888 – Nébuleuse du Croissant",
+"cost": "Cygne",
+"testo": "Une bulle de gaz soufflée par une seule étoile : WR 136, une Wolf-Rayet qui perd de la masse à une vitesse impressionnante avant d'exploser en supernova. À environ 5 000 années-lumière, elle mesure 25 années-lumière. Le vent stellaire rapide rattrape le gaz expulsé auparavant et le comprime en une coquille lumineuse. Le bord rouge est de l'hydrogène (Hα) ; avec les filtres dual-band, comme le LP du Seestar, apparaît aussi une coquille extérieure bleu-vert d'oxygène (OIII). WR 136 n'a qu'environ 4,5 millions d'années : elle brûle vite et meurt jeune.",
+"periodo": "de juin à octobre ; dans le Cygne, au zénith les soirs d'été"
+},
+"de": {
+"nome": "NGC 6888 – Sichelnebel",
+"cost": "Schwan",
+"testo": "Eine Gasblase, die ein einziger Stern aufgeblasen hat: WR 136, ein Wolf-Rayet-Stern, der in rasendem Tempo Masse verliert, bevor er als Supernova explodiert. Etwa 5.000 Lichtjahre entfernt, ist sie 25 Lichtjahre breit. Der schnelle Sternwind holt das zuvor ausgestoßene Gas ein und presst es zu einer leuchtenden Schale. Der rote Rand ist Wasserstoff (Hα); mit Dualband-Filtern wie dem LP des Seestar erscheint auch eine blaugrüne äußere Schale aus Sauerstoff (OIII). WR 136 ist erst etwa 4,5 Millionen Jahre alt: Er brennt schnell und stirbt jung.",
+"periodo": "Juni bis Oktober; im Schwan, an Sommerabenden im Zenit"
+}
+},
+"SH2-140": {
+"it": {
+"nome": "Sh2-140 – nebulosa in Cefeo",
+"cost": "Cefeo",
+"testo": "Una regione HII a circa 2.500 anni luce, sul bordo della grande nube molecolare L1204. «Sh2» è il catalogo di Stewart Sharpless (1959), 313 nebulose a emissione dell'emisfero nord: la caccia preferita di chi ha già fatto tutti i Messier. La stella HD 211880 illumina il bordo della nube e lo fa brillare. Dietro questa «facciata» luminosa è nascosto un piccolo ammasso di stelle giovanissime, visibile solo nell'infrarosso. Soggetto debole e poco fotografato: ottimo per vedere chi tira fuori più segnale.",
+"periodo": "da agosto a dicembre; in Cefeo, circumpolare dall'Italia"
+},
+"en": {
+"nome": "Sh2-140 – nebula in Cepheus",
+"cost": "Cepheus",
+"testo": "An HII region about 2,500 light-years away, on the edge of the large molecular cloud L1204. “Sh2” is Stewart Sharpless's catalogue (1959) of 313 emission nebulae in the northern hemisphere: the favourite hunting ground of those who have already done all the Messiers. The star HD 211880 lights up the edge of the cloud and makes it glow. Behind this bright “façade” hides a small cluster of very young stars, visible only in the infrared. A faint, rarely photographed subject: great for seeing who pulls out more signal.",
+"periodo": "August to December; in Cepheus, circumpolar from Italy"
+},
+"es": {
+"nome": "Sh2-140 – nebulosa en Cefeo",
+"cost": "Cefeo",
+"testo": "Una región HII a unos 2.500 años luz, en el borde de la gran nube molecular L1204. «Sh2» es el catálogo de Stewart Sharpless (1959), 313 nebulosas de emisión del hemisferio norte: el coto de caza favorito de quien ya ha hecho todos los Messier. La estrella HD 211880 ilumina el borde de la nube y lo hace brillar. Detrás de esta «fachada» luminosa se esconde un pequeño cúmulo de estrellas jovencísimas, visible solo en el infrarrojo. Un objeto débil y poco fotografiado: ideal para ver quién saca más señal.",
+"periodo": "de agosto a diciembre; en Cefeo, circumpolar desde Italia"
+},
+"fr": {
+"nome": "Sh2-140 – nébuleuse dans Céphée",
+"cost": "Céphée",
+"testo": "Une région HII à environ 2 500 années-lumière, au bord du grand nuage moléculaire L1204. « Sh2 » est le catalogue de Stewart Sharpless (1959), 313 nébuleuses en émission de l'hémisphère nord : le terrain de chasse favori de ceux qui ont déjà fait tous les Messier. L'étoile HD 211880 éclaire le bord du nuage et le fait briller. Derrière cette « façade » lumineuse se cache un petit amas d'étoiles très jeunes, visible seulement en infrarouge. Un sujet faible et peu photographié : idéal pour voir qui fait ressortir le plus de signal.",
+"periodo": "d'août à décembre ; dans Céphée, circumpolaire depuis l'Italie"
+},
+"de": {
+"nome": "Sh2-140 – Nebel im Kepheus",
+"cost": "Kepheus",
+"testo": "Eine HII-Region in etwa 2.500 Lichtjahren Entfernung, am Rand der großen Molekülwolke L1204. „Sh2“ ist der Katalog von Stewart Sharpless (1959) mit 313 Emissionsnebeln der Nordhalbkugel: das liebste Jagdrevier derer, die schon alle Messier-Objekte haben. Der Stern HD 211880 beleuchtet den Rand der Wolke und bringt ihn zum Leuchten. Hinter dieser hellen „Fassade“ verbirgt sich ein kleiner Haufen sehr junger Sterne, der nur im Infrarot sichtbar ist. Ein schwaches, selten fotografiertes Motiv: ideal, um zu sehen, wer mehr Signal herausholt.",
+"periodo": "August bis Dezember; im Kepheus, von Italien aus zirkumpolar"
+}
+},
+"M39": {
+"it": {
+"nome": "M 39 – ammasso aperto nel Cigno",
+"cost": "Cigno",
+"testo": "Un ammasso aperto vicino, a circa 800 anni luce, con una trentina di stelle brillanti disposte quasi a triangolo. È giovane per gli standard stellari: circa 250-300 milioni di anni. Si vede anche a occhio nudo sotto un cielo buio, come una macchiolina nella Via Lattea del Cigno. Messier lo inserì nel 1764, ma lo aveva già notato Le Gentil nel 1750. Per il Seestar è un soggetto «facile» e molto didattico: i colori delle stelle raccontano la loro temperatura.",
+"periodo": "da luglio a novembre; nel Cigno, alto la sera d'estate e d'autunno"
+},
+"en": {
+"nome": "M 39 – open cluster in Cygnus",
+"cost": "Cygnus",
+"testo": "A nearby open cluster, about 800 light-years away, with some thirty bright stars arranged almost in a triangle. It is young by stellar standards: about 250–300 million years. It is visible to the naked eye under a dark sky, as a small smudge in the Cygnus Milky Way. Messier added it in 1764, but Le Gentil had already noticed it in 1750. For the Seestar it is an “easy” and very instructive subject: the colours of the stars tell their temperature.",
+"periodo": "July to November; in Cygnus, high on summer and autumn evenings"
+},
+"es": {
+"nome": "M 39 – cúmulo abierto del Cisne",
+"cost": "Cisne",
+"testo": "Un cúmulo abierto cercano, a unos 800 años luz, con una treintena de estrellas brillantes dispuestas casi en triángulo. Es joven para los estándares estelares: unos 250–300 millones de años. Se ve a simple vista bajo un cielo oscuro, como una manchita en la Vía Láctea del Cisne. Messier lo incluyó en 1764, pero Le Gentil ya lo había notado en 1750. Para el Seestar es un objetivo «fácil» y muy didáctico: los colores de las estrellas cuentan su temperatura.",
+"periodo": "de julio a noviembre; en el Cisne, alto las noches de verano y otoño"
+},
+"fr": {
+"nome": "M 39 – amas ouvert du Cygne",
+"cost": "Cygne",
+"testo": "Un amas ouvert proche, à environ 800 années-lumière, avec une trentaine d'étoiles brillantes disposées presque en triangle. Il est jeune à l'échelle stellaire : environ 250–300 millions d'années. Il est visible à l'œil nu sous un ciel noir, comme une petite tache dans la Voie lactée du Cygne. Messier l'ajouta en 1764, mais Le Gentil l'avait déjà remarqué en 1750. Pour le Seestar c'est un sujet « facile » et très pédagogique : les couleurs des étoiles racontent leur température.",
+"periodo": "de juillet à novembre ; dans le Cygne, haut les soirs d'été et d'automne"
+},
+"de": {
+"nome": "M 39 – offener Sternhaufen im Schwan",
+"cost": "Schwan",
+"testo": "Ein naher offener Sternhaufen in etwa 800 Lichtjahren Entfernung, mit rund dreißig hellen Sternen, die fast ein Dreieck bilden. Nach Sternenmaßstäben jung: etwa 250–300 Millionen Jahre. Unter dunklem Himmel ist er mit bloßem Auge als kleiner Fleck in der Milchstraße des Schwans zu sehen. Messier nahm ihn 1764 auf, doch Le Gentil hatte ihn schon 1750 bemerkt. Für den Seestar ein „leichtes“ und sehr lehrreiches Motiv: Die Farben der Sterne erzählen von ihrer Temperatur.",
+"periodo": "Juli bis November; im Schwan, hoch an Sommer- und Herbstabenden"
+}
+},
+"NGC925": {
+"it": {
+"nome": "NGC 925 – spirale barrata nel Triangolo",
+"cost": "Triangolo",
+"testo": "Una galassia a spirale barrata a circa 30 milioni di anni luce, vicina in cielo a M 33 ma molto più lontana e debole. Ha una barra centrale evidente e bracci asimmetrici, forse disturbati da un antico incontro con un'altra galassia. Il telescopio spaziale Hubble ha misurato le sue Cefeidi per calcolare la scala delle distanze dell'universo. Per un 50 mm è un bersaglio difficile: piccola e a bassa luminosità superficiale. Qui abbiamo solo 42 pose: serve come esempio di «quanto non basta».",
+"periodo": "da ottobre a gennaio; nel Triangolo, a pochi gradi da M 33"
+},
+"en": {
+"nome": "NGC 925 – barred spiral in Triangulum",
+"cost": "Triangulum",
+"testo": "A barred spiral galaxy about 30 million light-years away, close to M 33 in the sky but much farther and fainter. It has an obvious central bar and asymmetric arms, perhaps disturbed by an ancient encounter with another galaxy. The Hubble Space Telescope measured its Cepheids to calibrate the distance scale of the universe. For a 50 mm it is a hard target: small and with low surface brightness. Here we have only 42 exposures: it serves as an example of “how much is not enough”.",
+"periodo": "October to January; in Triangulum, a few degrees from M 33"
+},
+"es": {
+"nome": "NGC 925 – espiral barrada del Triángulo",
+"cost": "Triángulo",
+"testo": "Una galaxia espiral barrada a unos 30 millones de años luz, cerca de M 33 en el cielo pero mucho más lejana y débil. Tiene una barra central evidente y brazos asimétricos, quizá perturbados por un antiguo encuentro con otra galaxia. El telescopio espacial Hubble midió sus cefeidas para calibrar la escala de distancias del universo. Para un 50 mm es un objetivo difícil: pequeña y de bajo brillo superficial. Aquí solo tenemos 42 tomas: sirve como ejemplo de «lo que no basta».",
+"periodo": "de octubre a enero; en el Triángulo, a pocos grados de M 33"
+},
+"fr": {
+"nome": "NGC 925 – spirale barrée du Triangle",
+"cost": "Triangle",
+"testo": "Une galaxie spirale barrée à environ 30 millions d'années-lumière, proche de M 33 dans le ciel mais bien plus lointaine et faible. Elle a une barre centrale marquée et des bras asymétriques, peut-être perturbés par une ancienne rencontre avec une autre galaxie. Le télescope spatial Hubble a mesuré ses céphéides pour étalonner l'échelle des distances de l'univers. Pour un 50 mm c'est une cible difficile : petite et de faible brillance de surface. Ici nous n'avons que 42 poses : elle sert d'exemple de « ce qui ne suffit pas ».",
+"periodo": "d'octobre à janvier ; dans le Triangle, à quelques degrés de M 33"
+},
+"de": {
+"nome": "NGC 925 – Balkenspirale im Dreieck",
+"cost": "Dreieck",
+"testo": "Eine Balkenspiralgalaxie in etwa 30 Millionen Lichtjahren Entfernung, am Himmel nahe M 33, aber viel weiter weg und lichtschwächer. Sie hat einen deutlichen Zentralbalken und asymmetrische Arme, vielleicht gestört durch eine frühere Begegnung mit einer anderen Galaxie. Das Weltraumteleskop Hubble hat ihre Cepheiden vermessen, um die Entfernungsskala des Universums zu eichen. Für ein 50-mm-Gerät ein schwieriges Ziel: klein und mit geringer Flächenhelligkeit. Hier haben wir nur 42 Belichtungen: ein Beispiel dafür, „wie viel nicht reicht“.",
+"periodo": "Oktober bis Januar; im Dreieck, wenige Grad von M 33 entfernt"
+}
+},
+"NGC1579": {
+"it": {
+"nome": "NGC 1579 – Trifida del Nord",
+"cost": "Perseo",
+"testo": "Una piccola nebulosa a emissione e riflessione a circa 2.100 anni luce, chiamata «Trifida del Nord» perché ricorda in miniatura la Trifida M 20. La illumina una stella giovane e massiccia nascosta nella polvere, LkHα 101. Le lane scure che la tagliano sono polvere fredda in primo piano. È compatta, pochi primi d'arco: per il Seestar è un oggetto piccolo, che chiede molto tempo e cieli stabili.",
+"periodo": "da novembre a febbraio; in Perseo, alta nelle sere d'inverno"
+},
+"en": {
+"nome": "NGC 1579 – Northern Trifid Nebula",
+"cost": "Perseus",
+"testo": "A small emission and reflection nebula about 2,100 light-years away, called the “Northern Trifid” because it looks like a miniature of the Trifid, M 20. It is lit by a young, massive star hidden in the dust, LkHα 101. The dark lanes cutting through it are cold dust in the foreground. It is compact, a few arcminutes: for the Seestar it is a small object that needs a lot of time and steady skies.",
+"periodo": "November to February; in Perseus, high on winter evenings"
+},
+"es": {
+"nome": "NGC 1579 – Trífida del Norte",
+"cost": "Perseo",
+"testo": "Una pequeña nebulosa de emisión y reflexión a unos 2.100 años luz, llamada «Trífida del Norte» porque recuerda en miniatura a la Trífida, M 20. La ilumina una estrella joven y masiva oculta en el polvo, LkHα 101. Las bandas oscuras que la atraviesan son polvo frío en primer plano. Es compacta, pocos minutos de arco: para el Seestar es un objeto pequeño que pide mucho tiempo y cielos estables.",
+"periodo": "de noviembre a febrero; en Perseo, alta en las noches de invierno"
+},
+"fr": {
+"nome": "NGC 1579 – Trifide du Nord",
+"cost": "Persée",
+"testo": "Une petite nébuleuse en émission et par réflexion à environ 2 100 années-lumière, appelée « Trifide du Nord » parce qu'elle rappelle en miniature la Trifide, M 20. Elle est éclairée par une étoile jeune et massive cachée dans la poussière, LkHα 101. Les bandes sombres qui la traversent sont de la poussière froide au premier plan. Elle est compacte, quelques minutes d'arc : pour le Seestar c'est un petit objet qui demande beaucoup de temps et un ciel stable.",
+"periodo": "de novembre à février ; dans Persée, haute les soirs d'hiver"
+},
+"de": {
+"nome": "NGC 1579 – Nördlicher Trifidnebel",
+"cost": "Perseus",
+"testo": "Ein kleiner Emissions- und Reflexionsnebel in etwa 2.100 Lichtjahren Entfernung, „Nördlicher Trifid“ genannt, weil er an eine Miniatur des Trifidnebels M 20 erinnert. Er wird von einem jungen, massereichen Stern beleuchtet, der im Staub verborgen ist: LkHα 101. Die dunklen Bänder, die ihn durchziehen, sind kalter Staub im Vordergrund. Er ist kompakt, wenige Bogenminuten: Für den Seestar ein kleines Objekt, das viel Zeit und ruhige Luft braucht.",
+"periodo": "November bis Februar; im Perseus, hoch an Winterabenden"
+}
+},
+"IC1318A": {
+"it": {
+"nome": "IC 1318A – parte della Nebulosa Farfalla",
+"cost": "Cigno",
+"testo": "Una porzione della grande nebulosa che circonda Sadr, la stella centrale del Cigno. Il complesso IC 1318 è diviso in due «ali» da una lunga lana di polvere scura, LDN 889: da qui il nome Farfalla. Il gas rosso è idrogeno ionizzato dalla luce di stelle giovani e calde, a circa 4.000-5.000 anni luce. Sadr invece è in primo piano, a soli 1.800 anni luce: non è lei ad accendere la nebulosa.",
+"periodo": "da giugno a ottobre; attorno a Sadr, al centro della croce del Cigno"
+},
+"en": {
+"nome": "IC 1318A – part of the Butterfly Nebula",
+"cost": "Cygnus",
+"testo": "A portion of the large nebula surrounding Sadr, the central star of Cygnus. The IC 1318 complex is split into two “wings” by a long lane of dark dust, LDN 889: hence the name Butterfly. The red gas is hydrogen ionised by the light of young hot stars, about 4,000–5,000 light-years away. Sadr, on the other hand, is in the foreground, only 1,800 light-years away: it is not the star lighting up the nebula.",
+"periodo": "June to October; around Sadr, at the centre of the Cygnus cross"
+},
+"es": {
+"nome": "IC 1318A – parte de la Nebulosa Mariposa",
+"cost": "Cisne",
+"testo": "Una porción de la gran nebulosa que rodea a Sadr, la estrella central del Cisne. El complejo IC 1318 está dividido en dos «alas» por una larga banda de polvo oscuro, LDN 889: de ahí el nombre de Mariposa. El gas rojo es hidrógeno ionizado por la luz de estrellas jóvenes y calientes, a unos 4.000–5.000 años luz. Sadr, en cambio, está en primer plano, a solo 1.800 años luz: no es ella quien enciende la nebulosa.",
+"periodo": "de junio a octubre; alrededor de Sadr, en el centro de la cruz del Cisne"
+},
+"fr": {
+"nome": "IC 1318A – partie de la Nébuleuse du Papillon",
+"cost": "Cygne",
+"testo": "Une portion de la grande nébuleuse qui entoure Sadr, l'étoile centrale du Cygne. Le complexe IC 1318 est divisé en deux « ailes » par une longue bande de poussière sombre, LDN 889 : d'où le nom de Papillon. Le gaz rouge est de l'hydrogène ionisé par la lumière d'étoiles jeunes et chaudes, à environ 4 000–5 000 années-lumière. Sadr, en revanche, est au premier plan, à seulement 1 800 années-lumière : ce n'est pas elle qui allume la nébuleuse.",
+"periodo": "de juin à octobre ; autour de Sadr, au centre de la croix du Cygne"
+},
+"de": {
+"nome": "IC 1318A – Teil des Schmetterlingsnebels",
+"cost": "Schwan",
+"testo": "Ein Teil des großen Nebels um Sadr, den mittleren Stern des Schwans. Der Komplex IC 1318 wird von einem langen dunklen Staubband, LDN 889, in zwei „Flügel“ geteilt: daher der Name Schmetterling. Das rote Gas ist Wasserstoff, ionisiert vom Licht junger heißer Sterne, etwa 4.000–5.000 Lichtjahre entfernt. Sadr dagegen steht im Vordergrund, nur 1.800 Lichtjahre entfernt: Er ist nicht der Stern, der den Nebel zum Leuchten bringt.",
+"periodo": "Juni bis Oktober; um Sadr, in der Mitte des Schwanenkreuzes"
+}
+},
+"NGC1990": {
+"it": {
+"nome": "NGC 1990 – il velo attorno ad Alnilam",
+"cost": "Orione",
+"testo": "Alnilam è la stella centrale della Cintura di Orione: una supergigante blu a circa 2.000 anni luce, centinaia di migliaia di volte più luminosa del Sole. NGC 1990 è il tenue velo di gas e polvere che la circonda e ne riflette la luce. È uno di quegli oggetti in cui il soggetto non è la stella, ma l'alone appena percettibile attorno a lei. Per fotografarlo bisogna non «bruciare» la stella e allo stesso tempo tirare fuori il fondo.",
+"periodo": "da dicembre a marzo; Orione culmina verso le 22 a fine gennaio"
+},
+"en": {
+"nome": "NGC 1990 – the veil around Alnilam",
+"cost": "Orion",
+"testo": "Alnilam is the middle star of Orion's Belt: a blue supergiant about 2,000 light-years away, hundreds of thousands of times more luminous than the Sun. NGC 1990 is the faint veil of gas and dust that surrounds it and reflects its light. It is one of those objects where the subject is not the star but the barely perceptible halo around it. To photograph it you must not “burn out” the star while still pulling out the background.",
+"periodo": "December to March; Orion culminates around 10 pm at the end of January"
+},
+"es": {
+"nome": "NGC 1990 – el velo alrededor de Alnilam",
+"cost": "Orión",
+"testo": "Alnilam es la estrella central del Cinturón de Orión: una supergigante azul a unos 2.000 años luz, cientos de miles de veces más luminosa que el Sol. NGC 1990 es el tenue velo de gas y polvo que la rodea y refleja su luz. Es uno de esos objetos en los que el protagonista no es la estrella sino el halo apenas perceptible que la rodea. Para fotografiarlo hay que no «quemar» la estrella y a la vez sacar el fondo.",
+"periodo": "de diciembre a marzo; Orión culmina hacia las 22 h a finales de enero"
+},
+"fr": {
+"nome": "NGC 1990 – le voile autour d'Alnilam",
+"cost": "Orion",
+"testo": "Alnilam est l'étoile centrale du Baudrier d'Orion : une supergéante bleue à environ 2 000 années-lumière, des centaines de milliers de fois plus lumineuse que le Soleil. NGC 1990 est le voile ténu de gaz et de poussière qui l'entoure et réfléchit sa lumière. C'est un de ces objets où le sujet n'est pas l'étoile mais le halo à peine perceptible qui l'entoure. Pour le photographier, il faut ne pas « brûler » l'étoile tout en faisant ressortir le fond.",
+"periodo": "de décembre à mars ; Orion culmine vers 22 h fin janvier"
+},
+"de": {
+"nome": "NGC 1990 – der Schleier um Alnilam",
+"cost": "Orion",
+"testo": "Alnilam ist der mittlere Stern des Oriongürtels: ein blauer Überriese in etwa 2.000 Lichtjahren Entfernung, Hunderttausende Male heller als die Sonne. NGC 1990 ist der zarte Schleier aus Gas und Staub, der ihn umgibt und sein Licht reflektiert. Eines jener Objekte, bei denen nicht der Stern das Motiv ist, sondern der kaum wahrnehmbare Hof um ihn herum. Um ihn zu fotografieren, darf man den Stern nicht „ausbrennen“ und muss zugleich den Hintergrund herausholen.",
+"periodo": "Dezember bis März; Orion kulminiert Ende Januar gegen 22 Uhr"
+}
+},
+"C14": {
+"it": {
+"nome": "C 14 – Doppio Ammasso di Perseo",
+"cost": "Perseo",
+"testo": "Due ammassi aperti affiancati, NGC 869 e NGC 884, a circa 7.500 anni luce. Da un cielo buio si vedono a occhio nudo come una macchiolina lattiginosa tra Perseo e Cassiopea. Sono giovanissimi, circa 13-14 milioni di anni, e ognuno conta centinaia di stelle: soprattutto supergiganti blu, con qualche supergigante rossa che spicca per colore. Per l'elaborazione la sfida non è il segnale, che abbonda, ma il colore delle stelle senza bruciarle.",
+"periodo": "da settembre a febbraio; tra Perseo e Cassiopea, circumpolare dall'Italia"
+},
+"en": {
+"nome": "C 14 – Double Cluster in Perseus",
+"cost": "Perseus",
+"testo": "Two open clusters side by side, NGC 869 and NGC 884, about 7,500 light-years away. From a dark sky they show to the naked eye as a milky smudge between Perseus and Cassiopeia. They are very young, about 13-14 million years, and each holds hundreds of stars: mostly blue supergiants, with a few red supergiants standing out in colour. For processing the challenge is not signal, which is plentiful, but star colour without burning them out.",
+"periodo": "September to February; between Perseus and Cassiopeia, circumpolar from Italy"
+},
+"es": {
+"nome": "C 14 – Doble Cúmulo de Perseo",
+"cost": "Perseo",
+"testo": "Dos cúmulos abiertos uno junto al otro, NGC 869 y NGC 884, a unos 7.500 años luz. Desde un cielo oscuro se ven a simple vista como una manchita lechosa entre Perseo y Casiopea. Son muy jóvenes, unos 13-14 millones de años, y cada uno tiene cientos de estrellas: sobre todo supergigantes azules, con alguna supergigante roja que destaca por su color. Al procesar, el reto no es la señal, que sobra, sino el color de las estrellas sin quemarlas.",
+"periodo": "de septiembre a febrero; entre Perseo y Casiopea, circumpolar desde Italia"
+},
+"fr": {
+"nome": "C 14 – Double amas de Persée",
+"cost": "Persée",
+"testo": "Deux amas ouverts côte à côte, NGC 869 et NGC 884, à environ 7 500 années-lumière. Sous un ciel noir, on les voit à l'œil nu comme une petite tache laiteuse entre Persée et Cassiopée. Ils sont très jeunes, environ 13-14 millions d'années, et chacun compte des centaines d'étoiles : surtout des supergéantes bleues, avec quelques supergéantes rouges qui ressortent par leur couleur. Au traitement, le défi n'est pas le signal, abondant, mais la couleur des étoiles sans les brûler.",
+"periodo": "de septembre à février ; entre Persée et Cassiopée, circumpolaire depuis l'Italie"
+},
+"de": {
+"nome": "C 14 – Doppelsternhaufen im Perseus",
+"cost": "Perseus",
+"testo": "Zwei offene Sternhaufen nebeneinander, NGC 869 und NGC 884, etwa 7.500 Lichtjahre entfernt. Unter dunklem Himmel sieht man sie mit bloßem Auge als milchigen Fleck zwischen Perseus und Kassiopeia. Sie sind sehr jung, etwa 13-14 Millionen Jahre, und jeder zählt Hunderte Sterne: vor allem blaue Überriesen, dazu einige rote Überriesen, die farblich hervorstechen. Bei der Bearbeitung ist nicht das Signal die Herausforderung, davon gibt es reichlich, sondern die Sternfarben, ohne die Sterne auszubrennen.",
+"periodo": "September bis Februar; zwischen Perseus und Kassiopeia, von Italien aus zirkumpolar"
+}
+},
+"IC434": {
+"it": {
+"nome": "IC 434 – Nebulosa Testa di Cavallo",
+"cost": "Orione",
+"testo": "La «testa» è Barnard 33, una nube scura di polvere e gas freddo che si staglia contro IC 434, una nebulosa a emissione rossa accesa dalla stella σ Orionis. Dista circa 1.400 anni luce ed è alta circa 3,5 anni luce. È una delle sagome più famose del cielo, ma è debole e chiede molto tempo di posa. Nello stesso campo ci sono NGC 2024, la Nebulosa Fiamma, accanto ad Alnitak, la stella più orientale della Cintura di Orione, e la piccola nebulosa a riflessione azzurra NGC 2023.",
+"periodo": "da dicembre a marzo; Orione culmina verso le 22 a fine gennaio"
+},
+"en": {
+"nome": "IC 434 – Horsehead Nebula",
+"cost": "Orion",
+"testo": "The “head” is Barnard 33, a dark cloud of dust and cold gas silhouetted against IC 434, a red emission nebula lit by the star σ Orionis. It is about 1,400 light-years away and about 3.5 light-years tall. It is one of the most famous shapes in the sky, but it is faint and needs a lot of exposure time. The same field holds NGC 2024, the Flame Nebula, next to Alnitak, the easternmost star of Orion's Belt, and the small blue reflection nebula NGC 2023.",
+"periodo": "December to March; Orion culminates around 10 pm at the end of January"
+},
+"es": {
+"nome": "IC 434 – Nebulosa Cabeza de Caballo",
+"cost": "Orión",
+"testo": "La «cabeza» es Barnard 33, una nube oscura de polvo y gas frío que se recorta sobre IC 434, una nebulosa de emisión roja iluminada por la estrella σ Orionis. Está a unos 1.400 años luz y mide unos 3,5 años luz de alto. Es una de las siluetas más famosas del cielo, pero es débil y pide mucho tiempo de exposición. En el mismo campo están NGC 2024, la Nebulosa de la Llama, junto a Alnitak, la estrella más oriental del Cinturón de Orión, y la pequeña nebulosa de reflexión azul NGC 2023.",
+"periodo": "de diciembre a marzo; Orión culmina hacia las 22 h a finales de enero"
+},
+"fr": {
+"nome": "IC 434 – Nébuleuse de la Tête de Cheval",
+"cost": "Orion",
+"testo": "La « tête » est Barnard 33, un nuage sombre de poussière et de gaz froid qui se découpe sur IC 434, une nébuleuse en émission rouge illuminée par l'étoile σ Orionis. Elle est à environ 1 400 années-lumière et haute d'environ 3,5 années-lumière. C'est l'une des silhouettes les plus célèbres du ciel, mais elle est faible et demande beaucoup de temps de pose. Dans le même champ se trouvent NGC 2024, la Nébuleuse de la Flamme, près d'Alnitak, l'étoile la plus orientale du Baudrier d'Orion, et la petite nébuleuse par réflexion bleue NGC 2023.",
+"periodo": "de décembre à mars ; Orion culmine vers 22 h fin janvier"
+},
+"de": {
+"nome": "IC 434 – Pferdekopfnebel",
+"cost": "Orion",
+"testo": "Der „Kopf“ ist Barnard 33, eine dunkle Wolke aus Staub und kaltem Gas vor IC 434, einem roten Emissionsnebel, den der Stern σ Orionis zum Leuchten bringt. Er ist etwa 1.400 Lichtjahre entfernt und etwa 3,5 Lichtjahre hoch. Eine der berühmtesten Silhouetten am Himmel, aber lichtschwach: sie braucht viel Belichtungszeit. Im selben Feld liegen NGC 2024, der Flammennebel, neben Alnitak, dem östlichsten Stern des Oriongürtels, und der kleine blaue Reflexionsnebel NGC 2023.",
+"periodo": "Dezember bis März; Orion kulminiert Ende Januar gegen 22 Uhr"
+}
+},
+"M31": {
+"it": {
+"nome": "M 31 – Galassia di Andromeda",
+"cost": "Andromeda",
+"testo": "La grande spirale più vicina alla Via Lattea: dista circa 2,5 milioni di anni luce ed è larga oltre 150.000 anni luce, con circa mille miliardi di stelle. È l'oggetto più lontano visibile a occhio nudo, ma nel cielo occupa sei volte il diametro della Luna piena e il suo disco esterno è debolissimo. Nello stesso campo ci sono le sue galassie satelliti M 32, compatta e brillante, e M 110, ellittica e diffusa. Le bande scure che attraversano il disco sono polvere interstellare vista di taglio.",
+"periodo": "da agosto a gennaio; culmina verso le 21 a fine novembre"
+},
+"en": {
+"nome": "M 31 – Andromeda Galaxy",
+"cost": "Andromeda",
+"testo": "The large spiral closest to the Milky Way: about 2.5 million light-years away and more than 150,000 light-years across, with roughly a trillion stars. It is the most distant object visible to the naked eye, yet it spans six full-Moon diameters and its outer disc is extremely faint. The same field holds its satellite galaxies M 32, compact and bright, and M 110, a diffuse elliptical. The dark lanes crossing the disc are interstellar dust seen nearly edge-on.",
+"periodo": "August to January; it culminates around 9 pm in late November"
+},
+"es": {
+"nome": "M 31 – Galaxia de Andrómeda",
+"cost": "Andrómeda",
+"testo": "La gran espiral más cercana a la Vía Láctea: está a unos 2,5 millones de años luz y mide más de 150.000 años luz, con cerca de un billón de estrellas. Es el objeto más lejano visible a simple vista, pero en el cielo ocupa seis veces el diámetro de la Luna llena y su disco exterior es debilísimo. En el mismo campo están sus galaxias satélite M 32, compacta y brillante, y M 110, elíptica y difusa. Las bandas oscuras que cruzan el disco son polvo interestelar visto casi de canto.",
+"periodo": "de agosto a enero; culmina hacia las 21 h a finales de noviembre"
+},
+"fr": {
+"nome": "M 31 – Galaxie d'Andromède",
+"cost": "Andromède",
+"testo": "La grande spirale la plus proche de la Voie lactée : elle se trouve à environ 2,5 millions d'années-lumière et mesure plus de 150 000 années-lumière, avec près de mille milliards d'étoiles. C'est l'objet le plus lointain visible à l'œil nu, mais il couvre six fois le diamètre de la pleine Lune et son disque externe est très faible. Le même champ contient ses galaxies satellites M 32, compacte et brillante, et M 110, elliptique et diffuse. Les bandes sombres qui traversent le disque sont des poussières interstellaires vues presque par la tranche.",
+"periodo": "d'août à janvier ; culmine vers 21 h fin novembre"
+},
+"de": {
+"nome": "M 31 – Andromedagalaxie",
+"cost": "Andromeda",
+"testo": "Die große Spiralgalaxie, die der Milchstraße am nächsten ist: rund 2,5 Millionen Lichtjahre entfernt und über 150.000 Lichtjahre groß, mit etwa einer Billion Sternen. Sie ist das fernste Objekt, das man mit bloßem Auge sieht, nimmt am Himmel aber sechs Vollmonddurchmesser ein, und ihre äußere Scheibe ist sehr lichtschwach. Im selben Feld liegen ihre Begleitgalaxien M 32, kompakt und hell, und M 110, eine diffuse Elliptische. Die dunklen Bänder über der Scheibe sind interstellarer Staub, fast von der Kante gesehen.",
+"periodo": "August bis Januar; Kulmination gegen 21 Uhr Ende November"
+}
+}
+}
