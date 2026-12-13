@@ -12,7 +12,7 @@ tutta la notte da solo su un unico oggetto e pubblicare **lo stack in tempo real
 alla pagina compare la sezione *Telescopio al lavoro, in diretta*.
 
 **La guida completa, con le trappole e il confronto con l'app su IC 434 e M 31, in 5 lingue:
-[Seestar S50 al comando di N.I.N.A.](https://dinobaldi.github.io/nottola/seestar-nina/)**
+[Controllare il Seestar S50 con N.I.N.A.](https://dinobaldi.github.io/nottola/seestar-nina/)**
 
 ![La sezione in diretta sulla pagina all-sky](immagini/sezione_live.jpg)
 
@@ -173,4 +173,4 @@ Flats: 3 sheets of paper under a fluorescent tube (0.87 s IR, 4.12 s LP); flat d
 Dark filter. See the Italian sections above for details and the pitfalls list.
 
 **Full guide, pitfalls and a comparison with the app on IC 434 and M 31, in 5 languages:
-[Seestar S50 under N.I.N.A. control](https://dinobaldi.github.io/nottola/seestar-nina/#en)**
+[Controlling the Seestar S50 with N.I.N.A.](https://dinobaldi.github.io/nottola/seestar-nina/#en)**
