@@ -11,6 +11,9 @@ tutta la notte da solo su un unico oggetto e pubblicare **lo stack in tempo real
 [Nottola all-sky](https://dinobaldi.github.io/nottola-allsky/): quando il telescopio è al lavoro, in cima
 alla pagina compare la sezione *Telescopio al lavoro, in diretta*.
 
+**La guida completa, con le trappole e il confronto con l'app su IC 434 e M 31, in 5 lingue:
+[Seestar S50 al comando di N.I.N.A.](https://dinobaldi.github.io/nottola/seestar-nina/)**
+
 ![La sezione in diretta sulla pagina all-sky](immagini/sezione_live.jpg)
 
 ## Perché
@@ -135,6 +138,15 @@ I dati dello strumento stanno in [`script/telescopio.json`](script/telescopio.js
 - Modalità equatoriale dichiarata con il Seestar in piano → errore di ~45° nei puntamenti.
 - La statistica `camera/capture/statistics` dell'API non corrisponde all'immagine salvata: per i dati
   dell'ultima posa usare `image-history`.
+- Dopo l'autofocus e la centratura N.I.N.A. torna al filtro del profilo: la prima notte due ore di IC 434 con il
+  filtro IR invece dell'LP. `notte.py` ora rimette l'LP dopo ogni autofocus e rilegge il filtro montato.
+- I FITS di N.I.N.A. dicono `RGGB` con `XBAYROFF = 1` e righe dall'alto: di fatto è GRBG. Il Livestack ignora lo
+  spostamento (nebulose verdi); per Siril conviene riscrivere l'intestazione.
+- Il Livestack tiene lo stack in memoria per nome dell'oggetto: per ripartire da zero serve un nome nuovo.
+- In altazimutale le pose da 20 s allungano le stelle (HFR 2,7 invece di 1,6): meglio 10 s.
+- La batteria non si legge via Alpaca: alle 4:23 il Seestar si è spento senza dark né parcheggio. Conviene fare i dark
+  presto; se la camera si scollega lo script si ferma invece di contare pose a vuoto.
+- Soglia di centratura 1′ troppo stretta ("slew failed" con l'oggetto centrato): meglio 1–2′.
 
 ## File
 
@@ -159,3 +171,6 @@ remotely over SSH and the **Advanced API** plugin, and publish the **Livestack**
 collecting photons. Key profile settings: bit depth **16**, gain 80, 2.9 µm, 250 mm, no location/time sync.
 Flats: 3 sheets of paper under a fluorescent tube (0.87 s IR, 4.12 s LP); flat darks and bias with the Seestar's
 Dark filter. See the Italian sections above for details and the pitfalls list.
+
+**Full guide, pitfalls and a comparison with the app on IC 434 and M 31, in 5 languages:
+[Seestar S50 under N.I.N.A. control](https://dinobaldi.github.io/nottola/seestar-nina/#en)**
